@@ -1,0 +1,34 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Variable files (may contain project IDs and secrets)
+*.tfvars
+*.tfvars.json
+
+# Generated VPN client config (contains private keys)
+wireguard-client.conf
+
+# GCP service account keys
+*credentials*.json
+*service-account*.json
+*.pem
+
+# macOS
+.DS_Store
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
